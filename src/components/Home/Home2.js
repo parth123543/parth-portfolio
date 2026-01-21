@@ -12,40 +12,28 @@ function Home2() {
             <h1 style={{ fontSize: "2.6em" }}>
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
-            <p className="home-about-body">
-              I’m a Software Engineer who loves transforming ideas into
-              reliable, scalable products. Over time, I’ve explored several
-              technologies and found my passion in building high-performance
-              systems and intuitive user experiences.
-              <br />
-              <br />
-              I’m proficient in
-              <i>
-                <b className="purple">
-                  {" "}
-                  JavaScript, C++, Rust, Node.js, and Java{" "}
-                </b>
-              </i>
-              — and I enjoy working across both backend and frontend stacks.
-              <br />
-              <br />
-              My key areas of interest include developing
-              <i>
-                <b className="purple">
-                  {" "}
-                  Web Applications, Blockchain Solutions,{" "}
-                </b>
-              </i>
-              and exploring new ways to bridge on-chain and off-chain systems.
-              <br />
-              <br />
-              Whenever possible, I love building projects with
-              <b className="purple"> Node.js </b> and modern frameworks like{" "}
-              <i>
-                <b className="purple">React.js</b> and{" "}
-                <b className="purple">Next.js</b>.
-              </i>
-            </p>
+            <p>
+  I’m a B.Tech Computer Science student with a strong interest in software
+  development, designing, and problem-solving. I enjoy turning ideas into
+  functional, visually appealing, and user-friendly applications while
+  continuously learning new technologies.
+</p>
+
+<p>
+  I’m comfortable working with <b className="purple">Java, C++, Python</b>, and
+  <b className="purple"> JavaScript</b>, and I have hands-on experience building
+  projects using <b className="purple">React.js</b> and
+  <b className="purple"> Next.js</b>. I also enjoy working on the design side of
+  products, focusing on clean UI and good user experience.
+</p>
+
+<p>
+  My main areas of interest include <b className="purple">web development</b>,
+  <b className="purple"> UI/UX design</b>, and <b className="purple">
+  data structures and algorithms</b>, along with exploring the fundamentals of
+  <b className="purple"> AI and Machine Learning</b>.
+</p>
+
           </Col>
           <Col md={4} className="myAvtar">
             <Tilt>

@@ -4,6 +4,9 @@ import macOs from "../../Assets/TechIcons/Apple MacOSX.svg";
 import chrome from "../../Assets/TechIcons/Google Chrome.svg";
 import vsCode from "../../Assets/TechIcons/vscode.svg";
 import intelliJ from "../../Assets/TechIcons/intellij-idea.svg";
+import Canva from "../../Assets/TechIcons/Canva.svg";
+import Figma from "../../Assets/TechIcons/Figma.svg";
+
 
 function Toolstack() {
   return (
@@ -25,6 +28,11 @@ function Toolstack() {
         <img src={intelliJ} alt="go" className="tech-icon-images" />
         <div className="tech-icons-text">IntelliJ</div>
       </Col>
+      <Col xs={4} md={2} className="tech-icons">
+  <img src={Canva} alt="Canva" />
+  <div className="tech-icons-text">Canva</div>
+</Col>
+
     </Row>
   );
 }
